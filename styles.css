@@ -210,6 +210,8 @@ nav.scrolled {
   grid-template-columns: 1fr 1fr;
   position: relative;
   overflow: hidden;
+  padding-bottom: 0 !important;
+  padding-right: 0 !important;
 }
 
 .hero-left {
@@ -1437,14 +1439,221 @@ footer {
   transition: transform 0.1s linear;
 }
 
-/* ── MOBILE ── */
-@media (max-width: 900px) {
+/* ── HAMBURGER BUTTON ── */
+.nav-hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 40px;
+  height: 40px;
+  background: transparent;
+  border: 1.5px solid rgba(7, 73, 63, 0.18);
+  border-radius: 10px;
+  cursor: pointer;
+  padding: 0 10px;
+  flex-shrink: 0;
+  transition: border-color 0.3s, background 0.3s;
+}
+
+.nav-hamburger span {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background: var(--dark);
+  border-radius: 2px;
+  transition: transform 0.35s ease, opacity 0.3s;
+}
+
+.nav-hamburger:hover {
+  border-color: var(--green);
+  background: var(--light-green);
+}
+
+.nav-hamburger.open span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.nav-hamburger.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.nav-hamburger.open span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* ── MOBILE NAV OVERLAY ── */
+.mobile-nav {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(320px, 85vw);
+  background: var(--white);
+  z-index: 500;
+  display: flex;
+  flex-direction: column;
+  padding: 28px 28px 40px;
+  box-shadow: -8px 0 40px rgba(7, 73, 63, 0.14);
+  transform: translateX(110%);
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.mobile-nav.open {
+  transform: translateX(0);
+}
+
+.mobile-nav-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.mobile-nav-close {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(7, 73, 63, 0.15);
+  background: transparent;
+  font-size: 16px;
+  color: var(--dark);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s, color 0.3s;
+}
+
+.mobile-nav-close:hover {
+  background: var(--green);
+  color: var(--white);
+  border-color: var(--green);
+}
+
+.mobile-nav-links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.mobile-nav-links li a {
+  display: block;
+  padding: 14px 16px;
+  font-size: 17px;
+  font-weight: 500;
+  color: var(--dark);
+  text-decoration: none;
+  border-radius: 12px;
+  transition: background 0.25s, color 0.25s;
+  letter-spacing: 0.2px;
+}
+
+.mobile-nav-links li a:hover {
+  background: var(--light-green);
+  color: var(--green);
+}
+
+.mobile-nav-footer {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-top: 28px;
+}
+
+.mobile-nav-footer .btn-primary {
+  flex: 1;
+  text-align: center;
+  padding: 13px 20px;
+}
+
+.mobile-nav-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(7, 73, 63, 0.35);
+  backdrop-filter: blur(3px);
+  z-index: 499;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.35s ease;
+}
+
+.mobile-nav-backdrop.open {
+  opacity: 1;
+  pointer-events: all;
+}
+
+/* ── NO CURSOR ON TOUCH ── */
+@media (hover: none) {
+  .cursor,
+  .cursor-ring {
+    display: none;
+  }
+}
+
+/* ── TABLET (≤ 1200px) ── */
+@media (max-width: 1200px) {
   nav {
-    padding: 18px 24px;
+    padding: 20px 36px;
   }
 
   nav.scrolled {
-    padding: 12px 24px;
+    padding: 14px 36px;
+  }
+
+  .nav-links {
+    gap: 24px;
+  }
+
+  .hero-left {
+    padding: 130px 36px 80px;
+  }
+
+  section {
+    padding: 80px 36px;
+  }
+
+  .hero-h1 {
+    font-size: clamp(38px, 4.5vw, 64px);
+  }
+
+  .about {
+    gap: 48px;
+  }
+
+  .values-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .companies-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .products-layout {
+    gap: 36px;
+  }
+
+  footer {
+    padding: 60px 36px;
+    gap: 28px;
+  }
+
+  .footer-bottom {
+    padding: 20px 36px;
+  }
+}
+
+/* ── MOBILE (≤ 900px) ── */
+@media (max-width: 900px) {
+  /* Navbar */
+  nav {
+    padding: 18px 20px;
+  }
+
+  nav.scrolled {
+    padding: 12px 20px;
   }
 
   .nav-links,
@@ -1452,88 +1661,217 @@ footer {
     display: none;
   }
 
+  .nav-hamburger {
+    display: flex;
+  }
+
+  /* Hero */
   .hero {
     grid-template-columns: 1fr;
+    min-height: auto;
   }
 
   .hero-left {
-    padding: 120px 24px 60px;
+    padding: 110px 20px 56px;
   }
 
   .hero-right {
     display: none;
   }
 
-  section {
-    padding: 70px 24px;
+  .hero-stats {
+    gap: 20px;
+    flex-wrap: wrap;
   }
 
+  .hero-stat-num {
+    font-size: 26px;
+  }
+
+  .hero-btns {
+    gap: 12px;
+  }
+
+  .btn-primary,
+  .btn-outline {
+    padding: 13px 26px;
+    font-size: 14px;
+  }
+
+  /* Sections */
+  section {
+    padding: 64px 20px;
+  }
+
+  /* About */
   .about {
     grid-template-columns: 1fr;
-    gap: 40px;
+    gap: 36px;
   }
 
-  .companies-grid {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .products-layout {
-    grid-template-columns: 1fr;
-    gap: 32px;
-  }
-
-  .news-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .contacts {
-    grid-template-columns: 1fr;
-    gap: 40px;
-  }
-
-  footer {
-    grid-template-columns: 1fr 1fr;
-    padding: 40px 24px;
-  }
-
-  .footer-bottom {
-    padding: 20px 24px;
-    flex-direction: column;
-    gap: 8px;
-    text-align: center;
-  }
-
-  .hero-stats {
-    gap: 24px;
-  }
-
-  .companies-header {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 20px;
-  }
-
-  .news-header {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 16px;
-  }
-
-  .values-grid {
+  .about-card-grid {
     grid-template-columns: 1fr 1fr;
   }
 
   .name-breakdown {
     grid-template-columns: 1fr;
   }
+
+  /* Values */
+  .values-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
+  /* Companies */
+  .companies-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .companies-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  /* Products */
+  .products-layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .products-showcase {
+    min-height: 280px;
+    padding: 28px;
+  }
+
+  /* News */
+  .news-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .news-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  /* Contacts */
+  .contacts {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .contact-form {
+    padding: 28px 20px;
+  }
+
+  /* Footer */
+  footer {
+    grid-template-columns: 1fr 1fr;
+    padding: 40px 20px;
+    gap: 32px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .footer-bottom {
+    padding: 18px 20px;
+    flex-direction: column;
+    gap: 6px;
+    text-align: center;
+  }
 }
 
-@media (max-width: 600px) {
+/* ── SMALL PHONES (≤ 480px) ── */
+@media (max-width: 480px) {
+  /* Hero */
+  .hero-left {
+    padding: 90px 16px 48px;
+  }
+
+  .hero-tag {
+    font-size: 11px;
+    padding: 6px 14px;
+  }
+
+  .hero-stats {
+    gap: 16px;
+  }
+
+  .hero-stat-num {
+    font-size: 22px;
+  }
+
+  .hero-btns {
+    flex-direction: column;
+  }
+
+  .btn-primary,
+  .btn-outline {
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+  }
+
+  /* Sections */
+  section {
+    padding: 52px 16px;
+  }
+
+  /* Values */
   .values-grid {
     grid-template-columns: 1fr;
   }
 
+  /* Companies */
   .companies-grid {
     grid-template-columns: 1fr;
+  }
+
+  /* About */
+  .about-card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Products */
+  .products-showcase {
+    padding: 22px 16px;
+  }
+
+  .ps-bottom {
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  /* Contact form */
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-form {
+    padding: 22px 16px;
+    border-radius: 20px;
+  }
+
+  /* Footer */
+  footer {
+    grid-template-columns: 1fr;
+    padding: 36px 16px;
+  }
+
+  .footer-bottom {
+    padding: 16px;
+  }
+
+  /* Nav */
+  nav {
+    padding: 16px;
+  }
+
+  nav.scrolled {
+    padding: 10px 16px;
   }
 }

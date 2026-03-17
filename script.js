@@ -310,9 +310,12 @@ function applyLang() {
       }
     }
   });
-  // Update toggle button label
+  // Update toggle button labels (main + mobile nav)
   const btn = document.getElementById('langToggle');
   if (btn) btn.textContent = lang === 'uz' ? 'RU' : 'UZ';
+  document.querySelectorAll('.mobile-nav-footer .lang-toggle').forEach(b => {
+    b.textContent = lang === 'uz' ? 'RU' : 'UZ';
+  });
 
   // Update select options
   const topicSelect = document.getElementById('topicSelect');
@@ -400,6 +403,18 @@ document.querySelectorAll('a,button,.company-card,.product-item,.news-card').for
   el.addEventListener('mouseenter', () => { cursor.style.width='16px'; cursor.style.height='16px'; ring.style.width='56px'; ring.style.height='56px'; });
   el.addEventListener('mouseleave', () => { cursor.style.width='10px'; cursor.style.height='10px'; ring.style.width='38px'; ring.style.height='38px'; });
 });
+
+// ── MOBILE NAV ──
+function toggleMobileNav() {
+  const nav = document.getElementById('mobileNav');
+  const backdrop = document.getElementById('mobileNavBackdrop');
+  const hamburger = document.getElementById('navHamburger');
+  const isOpen = nav.classList.contains('open');
+  nav.classList.toggle('open', !isOpen);
+  backdrop.classList.toggle('open', !isOpen);
+  hamburger.classList.toggle('open', !isOpen);
+  document.body.style.overflow = isOpen ? '' : 'hidden';
+}
 
 // ── NAVBAR ──
 const navbar = document.getElementById('navbar');

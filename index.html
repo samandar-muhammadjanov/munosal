@@ -37,8 +37,31 @@
     </ul>
     <button class="lang-toggle" id="langToggle" onclick="toggleLang()">RU</button>
     <button class="nav-cta" data-i18n="navCta" onclick="document.getElementById('contacts').scrollIntoView({behavior:'smooth'})">Bog'lanish</button>
+    <button class="nav-hamburger" id="navHamburger" aria-label="Menu" onclick="toggleMobileNav()">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </nav>
+
+<!-- MOBILE NAV OVERLAY -->
+<div class="mobile-nav" id="mobileNav">
+  <div class="mobile-nav-header">
+    <span class="brand" style="font-family:'Syne',sans-serif;font-weight:800;font-size:20px;color:var(--dark)">MUNOSAL</span>
+    <button class="mobile-nav-close" onclick="toggleMobileNav()" aria-label="Close">✕</button>
+  </div>
+  <ul class="mobile-nav-links">
+    <li><a href="#about" data-i18n="navAbout" onclick="toggleMobileNav()">Biz haqimizda</a></li>
+    <li><a href="#products" data-i18n="navProducts" onclick="toggleMobileNav()">Mahsulotlar</a></li>
+    <li><a href="#values" data-i18n="navValues" onclick="toggleMobileNav()">Qadriyatlar</a></li>
+    <li><a href="#news" data-i18n="navNews" onclick="toggleMobileNav()">Yangiliklar</a></li>
+    <li><a href="#contacts" data-i18n="navContact" onclick="toggleMobileNav()">Aloqa</a></li>
+  </ul>
+  <div class="mobile-nav-footer">
+    <button class="lang-toggle" onclick="toggleLang()">RU</button>
+    <button class="btn-primary" data-i18n="navCta" onclick="toggleMobileNav();document.getElementById('contacts').scrollIntoView({behavior:'smooth'})">Bog'lanish</button>
+  </div>
+</div>
+<div class="mobile-nav-backdrop" id="mobileNavBackdrop" onclick="toggleMobileNav()"></div>
 
 <!-- HERO -->
 <section class="hero" id="hero">

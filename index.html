@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MUNOSAL Holding — Sog'liqni Saqlash</title>
+<meta name="description" content="MUNOSAL Holding — ilmiy asoslangan, xavfsiz va samarali biologik faol qo'shimchalar ishlab chiqaruvchi yetakchi kompaniya.">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">
+    <svg class="nav-logo-svg" viewBox="130 430 210 220" xmlns="http://www.w3.org/2000/svg">
+      <path fill="#78BB30" d="M219.4,504.6c-0.2,13.5,5.7,24.7,15.5,34.3c7.7,7.6,16.8,13.8,24.5,21.4c11,10.8,20.1,22.6,22.9,37.8c3.5,19.1-3.8,39-24,49.4c-2.8,1.4-5.3,2-8.6,0.8c-10.2-3.9-19.6-9.1-27.9-15.8c-10.2-8.2-19.6-17.1-27.3-27.6c-8.4-11.4-14.6-23.8-18.8-37c-4.2-13.1-6-26.5-5.8-40.1c0.3-18.7,4.2-36.8,11.6-54.2c1.8-4.1,3.6-8.1,5.3-12.3c0.7-1.8,1.7-2.3,3.6-1.3c6.4,3.4,13.1,6.5,19.3,10.3c1.8,1.1,2.6,0.8,3.5-0.9c8-14.4,19.3-26.2,33.8-35c7.1-4.3,5.2-4.5,12.6,0c12.2,7.4,21.8,17.2,29.8,28.5c1.3,1.9,1.4,3-0.8,4.3c-3,1.8-5.9,3.8-8.7,5.9c-1.4,1-2.2,0.9-3.1-0.5c-3.3-5.1-7.1-9.9-11.5-14.2c-3.2-3.1-6.7-6-10.4-8.6c-1.3-0.9-2.3-0.8-3.5,0.1c-11.1,8.3-20,18.1-26.1,30.2C221.3,487.9,219.4,496.1,219.4,504.6z M203.4,502.1c0-2.9,0.3-5.7,0.8-8.5c0.4-2.4,1.6-7.8,1.6-7.8s-7.8-4.5-8-4.6c-1.3-0.9-2.1-0.5-2.5,0.8c-1,3-2,5.9-3,8.9c-5.7,17.1-7.3,34.6-5.5,52.3c1.5,14.5,6.2,28.1,13.2,41c4.8,8.9,11.2,17,18.4,24.4c9.3,9.6,19.7,17.8,32.2,23.5c1.6,0.7,2.8,0.7,4.3-0.4c10.9-8,13.5-18.9,11.6-31c-2.2-13.8-12.1-23.4-22-32.8c-7.6-7.3-16.6-13.2-23.8-21C220.4,546.5,203.4,526.4,203.4,502.1z"/>
+      <path fill="#78BB30" d="M291.2,627.1c0.3-1.6,1.1-2.6,1.8-3.6c9.9-15.9,16.7-33,21.2-50.9c2.5-9.8,4.4-19.7,5.5-29.6c1.2-10.9,1.1-21.8-0.7-32.7c-1.6-9.3-4-18.4-7.2-27.3c-1-2.7-1.2-2.8-3.8-1.3c-12,6.9-22.5,15.4-31.8,25.3c-2.8,2.9-4.6,5.1-7.2,8.2c-0.9,1.1-1.4,1.2-2.6,0.1c-2.6-2.8-4.9-5.9-7.2-8.9c-1.2-1.5-1.1-2.8,0.1-4.2c2-2.4,3.6-4.2,5.7-6.4c12.9-13.6,28.2-24.3,45.4-32.7c1.9-0.9,3.7-1.8,5.5-2.8c1.8-1,2.8-0.7,3.7,1.1c3.8,8.3,7.5,16.6,10.1,25.2c4.4,14.2,6.9,28.7,6.8,43.5c-0.1,19.8-4.5,38.9-13.6,56.9c-6.4,12.7-14.8,24.2-25.4,34.2C295.6,623,294.1,625.4,291.2,627.1z"/>
+      <path fill="#78BB30" d="M287.3,538.8c0-10.5,0-20.9,0-31.4c0-2,0.6-3.5,2.2-4.7c3.6-2.8,7.2-5.7,10.8-8.5c0.5-0.4,1.1-0.9,1.9-0.5c0.6,0.3,1,0.9,1,1.7c0,0.8,0,81.4,0,81.4s0,4.1-4.3,4.1c-2.9,0-5.8-0.1-8.7,0c-1.7,0.1-2.9-0.5-3.9-1.9c-12.5-21.7-50.4-67.9-58.8-75.4c-1.2-1.1-1.5-2.5-1.3-4c0.5-4.2,1.6-8.3,3-12.4c0.7-2,1.7-1.8,3-0.7c23.8,21.3,52,62.7,55.2,68.3C287.3,549.5,287.3,544.1,287.3,538.8z"/>
+    </svg>
+    <div class="nav-logo-text">
+      <span class="brand">MUNOSAL</span>
+      <span class="sub">Holding</span>
+    </div>
+  </a>
+  <div class="nav-right">
+    <ul class="nav-links">
+      <li><a href="#about" data-i18n="navAbout">Biz haqimizda</a></li>
+      <li><a href="#products" data-i18n="navProducts">Mahsulotlar</a></li>
+      <li><a href="#values" data-i18n="navValues">Qadriyatlar</a></li>
+      <li><a href="#news" data-i18n="navNews">Yangiliklar</a></li>
+      <li><a href="#contacts" data-i18n="navContact">Aloqa</a></li>
+    </ul>
+    <button class="lang-toggle" id="langToggle" onclick="toggleLang()">RU</button>
+    <button class="nav-cta" data-i18n="navCta" onclick="document.getElementById('contacts').scrollIntoView({behavior:'smooth'})">Bog'lanish</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-left">
+    <div class="hero-tag" data-i18n="heroTag">Ishonchli Sog'liqni Saqlash Kompaniyasi</div>
+    <h1 class="hero-h1">
+      <span data-i18n="heroH1Line1">Sog'liq —</span><br>
+      <em data-i18n="heroH1Em">Biz Uchun Birinchi</em>
+    </h1>
+    <p class="hero-desc" data-i18n="heroDesc">MUNOSAL Holding — ilmiy asoslangan, xavfsiz va samarali biologik faol qo'shimchalar (BAD) ishlab chiqaruvchi yetakchi kompaniya. Har bir mahsulotimiz kasallikni davolash emas, uning oldini olishga qaratilgan.</p>
+    <div class="hero-btns">
+      <a href="#products" class="btn-primary" data-i18n="heroBtn1">Mahsulotlarimiz</a>
+      <a href="#about" class="btn-outline">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+        <span data-i18n="heroBtn2">Biz haqimizda</span>
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="hero-stat-num">5<span>+</span></div>
+        <div class="hero-stat-label" data-i18n="heroStat1Label">yil tajriba</div>
+      </div>
+      <div>
+        <div class="hero-stat-num">50K<span>+</span></div>
+        <div class="hero-stat-label" data-i18n="heroStat2Label">mijozlar</div>
+      </div>
+      <div>
+        <div class="hero-stat-num">6<span>+</span></div>
+        <div class="hero-stat-label" data-i18n="heroStat3Label">mahsulot liniyasi</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-circles">
+      <div class="hc"></div><div class="hc"></div><div class="hc"></div><div class="hc"></div>
+    </div>
+    <div class="hero-dots">
+      <div class="hero-dot"></div><div class="hero-dot"></div><div class="hero-dot"></div><div class="hero-dot"></div><div class="hero-dot"></div><div class="hero-dot"></div>
+      <div class="hero-dot"></div><div class="hero-dot"></div><div class="hero-dot"></div><div class="hero-dot"></div><div class="hero-dot"></div><div class="hero-dot"></div>
+      <div class="hero-dot"></div><div class="hero-dot"></div><div class="hero-dot"></div><div class="hero-dot"></div><div class="hero-dot"></div><div class="hero-dot"></div>
+      <div class="hero-dot"></div><div class="hero-dot"></div><div class="hero-dot"></div><div class="hero-dot"></div><div class="hero-dot"></div><div class="hero-dot"></div>
+    </div>
+    <div class="hero-visual">
+      <svg class="hero-big-logo" viewBox="130 430 210 220" width="340" height="340" xmlns="http://www.w3.org/2000/svg">
+        <path fill="#78BB30" opacity="0.9" d="M219.4,504.6c-0.2,13.5,5.7,24.7,15.5,34.3c7.7,7.6,16.8,13.8,24.5,21.4c11,10.8,20.1,22.6,22.9,37.8c3.5,19.1-3.8,39-24,49.4c-2.8,1.4-5.3,2-8.6,0.8c-10.2-3.9-19.6-9.1-27.9-15.8c-10.2-8.2-19.6-17.1-27.3-27.6c-8.4-11.4-14.6-23.8-18.8-37c-4.2-13.1-6-26.5-5.8-40.1c0.3-18.7,4.2-36.8,11.6-54.2c1.8-4.1,3.6-8.1,5.3-12.3c0.7-1.8,1.7-2.3,3.6-1.3c6.4,3.4,13.1,6.5,19.3,10.3c1.8,1.1,2.6,0.8,3.5-0.9c8-14.4,19.3-26.2,33.8-35c7.1-4.3,5.2-4.5,12.6,0c12.2,7.4,21.8,17.2,29.8,28.5c1.3,1.9,1.4,3-0.8,4.3c-3,1.8-5.9,3.8-8.7,5.9c-1.4,1-2.2,0.9-3.1-0.5c-3.3-5.1-7.1-9.9-11.5-14.2c-3.2-3.1-6.7-6-10.4-8.6c-1.3-0.9-2.3-0.8-3.5,0.1c-11.1,8.3-20,18.1-26.1,30.2C221.3,487.9,219.4,496.1,219.4,504.6z M203.4,502.1c0-2.9,0.3-5.7,0.8-8.5c0.4-2.4,1.6-7.8,1.6-7.8s-7.8-4.5-8-4.6c-1.3-0.9-2.1-0.5-2.5,0.8c-1,3-2,5.9-3,8.9c-5.7,17.1-7.3,34.6-5.5,52.3c1.5,14.5,6.2,28.1,13.2,41c4.8,8.9,11.2,17,18.4,24.4c9.3,9.6,19.7,17.8,32.2,23.5c1.6,0.7,2.8,0.7,4.3-0.4c10.9-8,13.5-18.9,11.6-31c-2.2-13.8-12.1-23.4-22-32.8c-7.6-7.3-16.6-13.2-23.8-21C220.4,546.5,203.4,526.4,203.4,502.1z"/>
+        <path fill="#78BB30" opacity="0.9" d="M291.2,627.1c0.3-1.6,1.1-2.6,1.8-3.6c9.9-15.9,16.7-33,21.2-50.9c2.5-9.8,4.4-19.7,5.5-29.6c1.2-10.9,1.1-21.8-0.7-32.7c-1.6-9.3-4-18.4-7.2-27.3c-1-2.7-1.2-2.8-3.8-1.3c-12,6.9-22.5,15.4-31.8,25.3c-2.8,2.9-4.6,5.1-7.2,8.2c-0.9,1.1-1.4,1.2-2.6,0.1c-2.6-2.8-4.9-5.9-7.2-8.9c-1.2-1.5-1.1-2.8,0.1-4.2c2-2.4,3.6-4.2,5.7-6.4c12.9-13.6,28.2-24.3,45.4-32.7c1.9-0.9,3.7-1.8,5.5-2.8c1.8-1,2.8-0.7,3.7,1.1c3.8,8.3,7.5,16.6,10.1,25.2c4.4,14.2,6.9,28.7,6.8,43.5c-0.1,19.8-4.5,38.9-13.6,56.9c-6.4,12.7-14.8,24.2-25.4,34.2C295.6,623,294.1,625.4,291.2,627.1z"/>
+        <path fill="white" opacity="0.95" d="M287.3,538.8c0-10.5,0-20.9,0-31.4c0-2,0.6-3.5,2.2-4.7c3.6-2.8,7.2-5.7,10.8-8.5c0.5-0.4,1.1-0.9,1.9-0.5c0.6,0.3,1,0.9,1,1.7c0,0.8,0,81.4,0,81.4s0,4.1-4.3,4.1c-2.9,0-5.8-0.1-8.7,0c-1.7,0.1-2.9-0.5-3.9-1.9c-12.5-21.7-50.4-67.9-58.8-75.4c-1.2-1.1-1.5-2.5-1.3-4c0.5-4.2,1.6-8.3,3-12.4c0.7-2,1.7-1.8,3-0.7c23.8,21.3,52,62.7,55.2,68.3C287.3,549.5,287.3,544.1,287.3,538.8z"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-bar">
+  <div class="marquee-track" id="marqueeTrack">
+    <span class="marquee-item" data-i18n="mq1">Immunitetni kuchaytirish</span><span class="marquee-item marquee-sep">·</span>
+    <span class="marquee-item" data-i18n="mq2">Yurak-qon tomir salomatligi</span><span class="marquee-item marquee-sep">·</span>
+    <span class="marquee-item" data-i18n="mq3">Energiya va tonus</span><span class="marquee-item marquee-sep">·</span>
+    <span class="marquee-item" data-i18n="mq4">Bolalar uchun qo'shimchalar</span><span class="marquee-item marquee-sep">·</span>
+    <span class="marquee-item" data-i18n="mq5">Vitamin va mineral komplekslar</span><span class="marquee-item marquee-sep">·</span>
+    <span class="marquee-item" data-i18n="mq6">Ilmiy asoslangan formulalar</span><span class="marquee-item marquee-sep">·</span>
+    <span class="marquee-item" data-i18n="mq7">Xavfsiz va sifatli</span><span class="marquee-item marquee-sep">·</span>
+    <span class="marquee-item" data-i18n="mq8">Hamyonbop narxlar</span><span class="marquee-item marquee-sep">·</span>
+    <span class="marquee-item" data-i18n="mq1">Immunitetni kuchaytirish</span><span class="marquee-item marquee-sep">·</span>
+    <span class="marquee-item" data-i18n="mq2">Yurak-qon tomir salomatligi</span><span class="marquee-item marquee-sep">·</span>
+    <span class="marquee-item" data-i18n="mq3">Energiya va tonus</span><span class="marquee-item marquee-sep">·</span>
+    <span class="marquee-item" data-i18n="mq4">Bolalar uchun qo'shimchalar</span><span class="marquee-item marquee-sep">·</span>
+    <span class="marquee-item" data-i18n="mq5">Vitamin va mineral komplekslar</span><span class="marquee-item marquee-sep">·</span>
+    <span class="marquee-item" data-i18n="mq6">Ilmiy asoslangan formulalar</span><span class="marquee-item marquee-sep">·</span>
+    <span class="marquee-item" data-i18n="mq7">Xavfsiz va sifatli</span><span class="marquee-item marquee-sep">·</span>
+    <span class="marquee-item" data-i18n="mq8">Hamyonbop narxlar</span><span class="marquee-item marquee-sep">·</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about reveal" id="about">
+  <div class="about-left">
+    <span class="section-tag" data-i18n="aboutTag">Biz kimiz</span>
+    <h2 class="section-h2">
+      <span data-i18n="aboutH2Line1">Ilm, Sifat va</span><br>
+      <em data-i18n="aboutH2Em">Halollik</em>
+    </h2>
+    <p class="about-desc" data-i18n="aboutDesc">MUNOSAL HOLDING — sog'lom turmush tarzini qo'llab-quvvatlash, inson salomatligini mustahkamlash va hayot sifatini yaxshilashga qaratilgan innovatsion biologik faol qo'shimchalar (BAD) ishlab chiqaruvchi yetakchi kompaniyadir.</p>
+    <div class="about-mission">
+      <div class="about-mission-title" data-i18n="aboutMissionTitle">🎯 Bizning missiyamiz</div>
+      <div class="about-mission-text" data-i18n="aboutMissionText">Har bir insonning sog'lig'ini qo'llab-quvvatlash, kasalliklarning oldini olish va hayot sifatini yaxshilash uchun ilmiy asoslangan, xavfsiz va samarali biologik faol qo'shimchalarni taqdim etish.</div>
+    </div>
+    <div class="about-list">
+      <div class="about-list-item">
+        <div class="about-check"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <span class="about-list-text" data-i18n="aboutItem1">Tajribali farmatsevt, biolog va shifokorlar jamoasi</span>
+      </div>
+      <div class="about-list-item">
+        <div class="about-check"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <span class="about-list-text" data-i18n="aboutItem2">Xalqaro standartlarga mos ishlab chiqarish tizimi</span>
+      </div>
+      <div class="about-list-item">
+        <div class="about-check"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <span class="about-list-text" data-i18n="aboutItem3">Innovatsion texnologiyalar va sifatli xomashyo</span>
+      </div>
+    </div>
+
+    <!-- MUNOSAL Name Breakdown -->
+    <div style="margin-top: 48px;">
+      <div class="section-tag" data-i18n="nameBreakTitle">MUNOSAL nomi tarixi</div>
+      <div class="name-breakdown">
+        <div class="nb-card">
+          <div class="nb-letter">MU</div>
+          <div class="nb-title" data-i18n="muLetterTitle">Multi / Immun / Metabolik</div>
+          <div class="nb-desc" data-i18n="muLetterDesc">Ko'p yo'nalishli ta'sir, immunitet va moddalar almashinuvini qo'llab-quvvatlash</div>
+        </div>
+        <div class="nb-card">
+          <div class="nb-letter">NO</div>
+          <div class="nb-title" data-i18n="noLetterTitle">Norma / Neuro / Nitric Oxide</div>
+          <div class="nb-desc" data-i18n="noLetterDesc">Organizm funksiyalarini me'yorga keltirish, nerv tizimi va qon aylanish balansi</div>
+        </div>
+        <div class="nb-card">
+          <div class="nb-letter">SAL</div>
+          <div class="nb-title" data-i18n="salLetterTitle">Salus (Lotincha)</div>
+          <div class="nb-desc" data-i18n="salLetterDesc">Sog'liq, shifo, hayot — tibbiyotdagi eng ishonchli atamalardan biri</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="about-right reveal">
+    <div class="about-card-grid">
+      <div class="about-card">
+        <div class="about-card-num" style="color:var(--green)">MUNOSAL</div>
+        <div class="about-card-title" data-i18n="aboutStatTitle1">Barcha yosh guruhlari uchun mahsulotlar</div>
+        <div class="about-card-label" data-i18n="aboutStatLabel1">Tug'ilgan chaqaloqdan umr ohirigacha</div>
+      </div>
+      <div class="about-card">
+        <div class="about-card-num" data-i18n="aboutStatNum2">100%</div>
+        <div class="about-card-label" data-i18n="aboutStatLabel2">Xavfsizlik nazorati</div>
+      </div>
+      <div class="about-card">
+        <div class="about-card-num" data-i18n="aboutStatNum3">Ilmiy</div>
+        <div class="about-card-label" data-i18n="aboutStatLabel3">Tadqiqotlarga asoslangan</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALUES -->
+<section class="values reveal" id="values">
+  <div class="values-header">
+    <span class="section-tag" data-i18n="valuesTag">Qadriyatlarimiz</span>
+    <h2 class="section-h2">
+      <span data-i18n="valuesH2">Nima uchun</span> <em data-i18n="valuesH2Em">MUNOSAL?</em>
+    </h2>
+  </div>
+  <div class="values-grid">
+    <div class="value-card reveal">
+      <div class="value-icon">🏆</div>
+      <div class="value-title" data-i18n="val1Title">Sifat va ishonchlilik</div>
+      <div class="value-desc" data-i18n="val1Desc">Har bir mahsulot yuqori sifat standartlariga javob beradi va sifat nazorati sinovlaridan o'tkaziladi.</div>
+    </div>
+    <div class="value-card reveal">
+      <div class="value-icon">🔬</div>
+      <div class="value-title" data-i18n="val2Title">Ilmiy yondashuv</div>
+      <div class="value-desc" data-i18n="val2Desc">Mahsulotlar klinik va ilmiy tadqiqotlarga asoslanadi. Farmatsevt va shifokorlar bilan yaqin hamkorlik.</div>
+    </div>
+    <div class="value-card reveal">
+      <div class="value-icon">🛡️</div>
+      <div class="value-title" data-i18n="val3Title">Xavfsizlik</div>
+      <div class="value-desc" data-i18n="val3Desc">Iste'molchilarning salomatligi biz uchun birinchi o'rinda. Har bir ingrediyent xavfsizlik tekshiruvidan o'tadi.</div>
+    </div>
+    <div class="value-card reveal">
+      <div class="value-icon">💡</div>
+      <div class="value-title" data-i18n="val4Title">Innovatsiya</div>
+      <div class="value-desc" data-i18n="val4Desc">Zamonaviy texnologiyalar va sifatli xomashyo bilan ishlash, doimiy yangi formulalar yaratish.</div>
+    </div>
+    <div class="value-card reveal">
+      <div class="value-icon">🤝</div>
+      <div class="value-title" data-i18n="val5Title">Halollik va oshkoralik</div>
+      <div class="value-desc" data-i18n="val5Desc">Hamkorlar, shifokorlar va iste'molchilar bilan doimiy ochiq muloqot va shaffoflik.</div>
+    </div>
+    <div class="value-card reveal">
+      <div class="value-icon">💰</div>
+      <div class="value-title" data-i18n="val6Title">Hamyonbop narxlar</div>
+      <div class="value-desc" data-i18n="val6Desc">BAD mahsulotlarimiz barcha toifadagi fuqarolar uchun qulay narxlarda taqdim etiladi.</div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products reveal" id="products">
+  <span class="section-tag" data-i18n="productsTag">Mahsulotlarimiz</span>
+  <h2 class="section-h2">
+    <span data-i18n="productsH2Line1">Sog'lom hayot uchun</span> <em data-i18n="productsH2Em">BAD Liniyalar</em>
+  </h2>
+  <p class="products-desc" data-i18n="productsDesc">Immunitet tizimini mustahkamlashdan tortib, enerji va tonusni oshirishgacha — har bir ehtiyoj uchun maxsus formulalar.</p>
+  <div class="products-layout">
+    <div class="product-list" id="productList">
+      <div class="product-item active" data-idx="0">
+        <span class="pi-num">01</span>
+        <span class="pi-name" data-i18n="pi1">Immunitetni kuchaytiruvchi qo'shimchalar</span>
+        <svg class="pi-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#78BB30" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </div>
+      <div class="product-item" data-idx="1">
+        <span class="pi-num">02</span>
+        <span class="pi-name" data-i18n="pi2">Yurak-qon tomir salomatligi</span>
+        <svg class="pi-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#78BB30" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </div>
+      <div class="product-item" data-idx="2">
+        <span class="pi-num">03</span>
+        <span class="pi-name" data-i18n="pi3">Bolalar uchun maxsus formulalar</span>
+        <svg class="pi-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#78BB30" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </div>
+      <div class="product-item" data-idx="3">
+        <span class="pi-num">04</span>
+        <span class="pi-name" data-i18n="pi4">Energiya va umumiy tonus</span>
+        <svg class="pi-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#78BB30" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </div>
+      <div class="product-item" data-idx="4">
+        <span class="pi-num">05</span>
+        <span class="pi-name" data-i18n="pi5">Vitamin va mineral komplekslar</span>
+        <svg class="pi-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#78BB30" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </div>
+      <div class="product-item" data-idx="5">
+        <span class="pi-num">06</span>
+        <span class="pi-name" data-i18n="pi6">Moddalar almashinuvi va metabolizm</span>
+        <svg class="pi-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#78BB30" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </div>
+    </div>
+    <div class="products-showcase" id="productShowcase">
+      <div>
+        <div class="ps-tag">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          01-Kategoriya
+        </div>
+        <div class="ps-title">Immunitetni<br>Kuchaytirish</div>
+        <div class="ps-desc">Immun tizimini mustahkamlash uchun maxsus formulalangan kompleks qo'shimchalar. Organizmni viruslar va bakteriyalarga qarshi himoya kuchini oshiradi.</div>
+      </div>
+      <div class="ps-bottom">
+        <div class="ps-metric"><div class="ps-metric-n">8+</div><div class="ps-metric-l">mahsulot</div></div>
+        <div class="ps-metric"><div class="ps-metric-n">100%</div><div class="ps-metric-l">xavfsiz</div></div>
+        <div class="ps-metric"><div class="ps-metric-n">Ilmiy</div><div class="ps-metric-l">asoslangan</div></div>
+      </div>
+      <div class="ps-big">🛡️</div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWS -->
+<section class="news reveal" id="news">
+  <div class="news-header">
+    <div>
+      <span class="section-tag" data-i18n="newsTag">Yangiliklar</span>
+      <h2 class="section-h2"><span data-i18n="newsH2">So'nggi</span> <em data-i18n="newsH2Em">Voqealar</em></h2>
+    </div>
+    <a href="#" class="btn-outline" data-i18n="newsBtn">Barcha yangiliklar</a>
+  </div>
+  <div class="news-grid">
+    <div class="news-card reveal">
+      <div class="news-card-img"><div class="news-card-img-inner">💊</div></div>
+      <div class="news-card-body">
+        <div class="news-meta">
+          <span class="news-cat" data-i18n="newsCat1">Kompaniya</span>
+          <span class="news-date" data-i18n="newsDate1">Mart 10, 2026</span>
+        </div>
+        <div class="news-title" data-i18n="newsTitle1">MUNOSAL HOLDING yangi BAD mahsulotlar seriyasini taqdim etdi</div>
+        <div class="news-excerpt" data-i18n="newsExcerpt1">Kompaniya immunitet tizimini kuchaytiruvchi va yurak-qon tomir salomatligini qo'llab-quvvatlovchi yangi mahsulotlar liniyasini bozorga chiqardi.</div>
+      </div>
+    </div>
+    <div class="news-card reveal">
+      <div class="news-card-img"><div class="news-card-img-inner">🌿</div></div>
+      <div class="news-card-body">
+        <div class="news-meta">
+          <span class="news-cat" data-i18n="newsCat2">Sog'liqni saqlash</span>
+          <span class="news-date" data-i18n="newsDate2">Fev 22, 2026</span>
+        </div>
+        <div class="news-title" data-i18n="newsTitle2">Kasalliklarning oldini olish — bizning asosiy g'oyamiz</div>
+      </div>
+    </div>
+    <div class="news-card reveal">
+      <div class="news-card-img"><div class="news-card-img-inner">🤝</div></div>
+      <div class="news-card-body">
+        <div class="news-meta">
+          <span class="news-cat" data-i18n="newsCat3">Hamkorlik</span>
+          <span class="news-date" data-i18n="newsDate3">Yan 15, 2026</span>
+        </div>
+        <div class="news-title" data-i18n="newsTitle3">MUNOSAL tibbiyot muassasalari bilan hamkorlikni kengaytirdi</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTS -->
+<section class="contacts reveal" id="contacts">
+  <div class="contact-info">
+    <span class="section-tag" data-i18n="contactTag">Aloqa</span>
+    <h2 class="section-h2">
+      <span data-i18n="contactH2Line1">Keling Birgalikda</span><br>
+      <em data-i18n="contactH2Em">Sog'lik Qo'laylaylik</em>
+    </h2>
+    <p class="contact-desc" data-i18n="contactDesc">Sherik, shifokor yoki xaridor bo'lasizmi — biz har doim muloqotga tayyormiz va savollaringizga javob beramiz.</p>
+    <div class="contact-items">
+      <div class="contact-item">
+        <div class="ci-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#07493F" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div>
+          <div class="ci-label" data-i18n="contactAddrLabel">Manzil</div>
+          <div class="ci-val">Toshkent, O'zbekiston</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="ci-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#07493F" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.48 2 2 0 0 1 3.59 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16.92z"/></svg>
+        </div>
+        <div>
+          <div class="ci-label" data-i18n="contactPhoneLabel">Telefon</div>
+          <div class="ci-val">+998 71 200 00 00</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="ci-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#07493F" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </div>
+        <div>
+          <div class="ci-label" data-i18n="contactEmailLabel">Email</div>
+          <div class="ci-val">info@munosal.uz</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="contact-form reveal">
+    <div class="form-title" data-i18n="formTitle">Xabar Yuboring</div>
+    <div class="form-row">
+      <div class="form-group">
+        <label data-i18n="formFirstName">Ism</label>
+        <input type="text" placeholder="Alisher">
+      </div>
+      <div class="form-group">
+        <label data-i18n="formLastName">Familiya</label>
+        <input type="text" placeholder="Karimov">
+      </div>
+    </div>
+    <div class="form-group">
+      <label data-i18n="formCompany">Tashkilot</label>
+      <input type="text" placeholder="Tashkilotingiz nomi">
+    </div>
+    <div class="form-group">
+      <label data-i18n="formTopic">Mavzu</label>
+      <select id="topicSelect">
+        <option>Hamkorlik taklifi</option>
+        <option>Mahsulot haqida ma'lumot</option>
+        <option>Shifokor uchun</option>
+        <option>Ish imkoniyatlari</option>
+        <option>Media va press</option>
+        <option>Boshqa</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label data-i18n="formMessage">Xabar</label>
+      <textarea id="msgTextarea" placeholder="Savollaringizni yozing…"></textarea>
+    </div>
+    <button class="btn-primary" id="submitBtn" style="width:100%;text-align:center" onclick="handleSubmit(this)">
+      <span data-i18n="formSubmit">Yuborish</span>
+    </button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-brand">
+    <div class="brand">MUNOSAL</div>
+    <div class="sub">Holding</div>
+    <p class="footer-desc" data-i18n="footerDesc">Ilm, sifat va halollikni birlashtirgan kompaniya. Tug'ilgan chaqaloqdan umr ohirigacha sog'liqni saqlaydi.</p>
+    <div class="footer-socials">
+      <a href="#" class="footer-social">in</a>
+      <a href="#" class="footer-social">tg</a>
+      <a href="#" class="footer-social">ig</a>
+      <a href="#" class="footer-social">yt</a>
+    </div>
+  </div>
+  <div class="footer-col">
+    <h4 data-i18n="footerColProducts">Mahsulotlar</h4>
+    <ul>
+      <li><a href="#products" data-i18n="footerProd1">Immunitet uchun</a></li>
+      <li><a href="#products" data-i18n="footerProd2">Yurak salomatligi</a></li>
+      <li><a href="#products" data-i18n="footerProd3">Bolalar uchun</a></li>
+      <li><a href="#products" data-i18n="footerProd4">Energiya va tonus</a></li>
+      <li><a href="#products" data-i18n="footerProd5">Vitaminlar</a></li>
+      <li><a href="#products" data-i18n="footerProd6">Metabolizm</a></li>
+    </ul>
+  </div>
+  <div class="footer-col">
+    <h4 data-i18n="footerColCompany">Kompaniya</h4>
+    <ul>
+      <li><a href="#about" data-i18n="footerComp1">Biz haqimizda</a></li>
+      <li><a href="#values" data-i18n="footerComp2">Missiya va qadriyatlar</a></li>
+      <li><a href="#about" data-i18n="footerComp3">Ilmiy tadqiqotlar</a></li>
+      <li><a href="#contacts" data-i18n="footerComp4">Karyera</a></li>
+      <li><a href="#news" data-i18n="footerComp5">Yangiliklar</a></li>
+      <li><a href="#contacts" data-i18n="footerComp6">Aloqa</a></li>
+    </ul>
+  </div>
+  <div class="footer-col">
+    <h4 data-i18n="footerColContact">Aloqa</h4>
+    <ul>
+      <li><a href="tel:+998712000000">+998 71 200 00 00</a></li>
+      <li><a href="mailto:info@munosal.uz">info@munosal.uz</a></li>
+      <li><a href="#">Toshkent, O'zbekiston</a></li>
+    </ul>
+  </div>
+</footer>
+<div class="footer-bottom">
+  <p data-i18n="footerCopy">© 2026 MUNOSAL Holding. Barcha huquqlar himoyalangan.</p>
+  <p data-i18n="footerLinks">Maxfiylik siyosati · Foydalanish shartlari</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
